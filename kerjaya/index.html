@@ -274,7 +274,7 @@ p{margin:0 0 1em;max-width:66ch}
     <div class="d30"><b>30 hari</b><span>Beri diri korang 30 hari untuk test telemarketing ni</span></div>
     <p>Kalau okay, teruskan. Tapi cuba bayangkan bulan depan. Orang yang join hari ni mungkin dah mula dapat RM3,000 hingga RM4,000 sebulan. Dan korang terfikir, "kalau aku join hari tu, mungkin bulan ni aku pun dah dapat."</p>
     <p><b style="color:#fff">Jangan biar "what if" tu ikut korang bertahun-tahun.</b> Kalau korang dah ready nak ubah hidup, langkah pertama dia cuma satu mesej.</p>
-    <a class="cta" href="#daftar" data-open>Saya nak join</a>
+    <a class="cta" href="#daftar" data-open>Saya nak join training</a>
     <p class="note" style="color:#b9c7ee;margin-top:12px">WhatsApp Dr. Mira Wong · 013-604 2088 · Ofis Meru, Ipoh</p>
   </div>
 </section>
@@ -302,7 +302,7 @@ p{margin:0 0 1em;max-width:66ch}
 </style>
 <div id="daftar" role="dialog" aria-modal="true" aria-labelledby="ft">
   <form class="fm" id="fm" novalidate>
-    <h3 id="ft">Saya nak join</h3>
+    <h3 id="ft">Saya nak join training</h3>
     <p class="note" style="margin:0">Isi maklumat ni, lepas tu tekan butang hijau. WhatsApp akan buka dengan jawapan awak siap ditaip.</p>
     <label for="f-nama">Nama</label><input id="f-nama" autocomplete="name" required>
     <label for="f-umur">Umur</label><input id="f-umur" inputmode="numeric" required>
@@ -328,7 +328,7 @@ const WA='60136042088';
 const dlg=document.getElementById('daftar'),go=document.getElementById('fgo'),err=document.getElementById('ferr');
 const T=[['f-nama','Nama'],['f-umur','Umur'],['f-tempat','Tinggal'],['f-trans','Datang ofis naik'],['f-kerja','Kerja sebelum ni']];
 const R=[['laptop','Ada laptop'],['masa','Boleh datang 10am-5pm'],['sales','Pengalaman sales'],['komit','Sanggup komited training']];
-const build=()=>{let miss=[],lines=['Hi Dr. Mira, saya dah baca pre-BOP dan saya nak join.',''];
+const build=()=>{let miss=[],lines=['Hi Dr. Mira, saya dah baca info kerjaya ni dan saya nak join training.',''];
  for(const [id,l] of T){const v=document.getElementById(id).value.trim();if(!v)miss.push(l);lines.push(l+': '+v)}
  for(const [n,l] of R){const c=document.querySelector('input[name='+n+']:checked');if(!c)miss.push(l);lines.push(l+': '+(c?c.value:''))}
  go.href='https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n'));return miss};
